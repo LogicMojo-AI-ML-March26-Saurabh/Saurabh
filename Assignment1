@@ -1,0 +1,100 @@
+Answer to question 1
+
+transactions = [1200, 3000, 250, 7800, 540, 3000, 9100, 250, 1500, 7800]
+num=[]
+for i in transactions:
+    y=transactions.count(i)
+    if y>1:
+        num.append(i)
+        #print(f"transaction of number {i}  has happened {y} times")
+print(num)
+unique = set(num)
+print(unique)
+for i in transactions:
+    if i > 5000:
+        print(f"transaction greater than 5000 is detected and the amount is {i}")
+sum = 0
+for i in transactions:
+    sum = sum + i
+print(f"the total sum is {sum}")
+new = []
+for i in transactions:
+    y=transactions.count(i)
+    if y == 1:
+        new.append(i)
+print(new)
+
+
+Answer to question 2
+ages = [25, 42, -1, 34, None, 52, 17, -5, 29, None, 46]
+valid_ages=[]
+age_greater_than30 =[]
+invalid_age=0
+for i in ages:
+    if i is None or i < 0:
+        invalid_age=invalid_age + 1
+        ages.remove(i)
+print(ages)
+for i in ages:
+    valid_ages.append(i)   
+print(valid_ages)
+sum=0
+n=len(valid_ages)
+for i in valid_ages:
+    sum=sum + i
+avg =sum/n
+print(avg)
+for i in valid_ages:
+    if i > 30:
+        age_greater_than30.append(i)
+print(age_greater_than30)
+print(f"The number of invalid age removed were {invalid_age}")
+
+Answer to question3
+
+products = ["Laptop","Phone","Tablet","Monitor","Headphones"] 
+amazon_prices = [75000, 45000, 30000, 20000, 5000] 
+flipkart_prices = [72000, 47000, 31000, 19500, 4800]
+combined_prices=[]
+combined_prices.extend(amazon_prices)
+combined_prices.extend(flipkart_prices)
+#print(combined_prices)
+n=len(products)
+for i in range(n):
+    print(products[i])
+    print(amazon_prices[i])
+    print(flipkart_prices[i])
+    if amazon_prices[i] < flipkart_prices[i]:
+        print(f"Price of {products[i]} at amazon is lower and price is {amazon_prices[i]}")
+        diff=flipkart_prices[i] - amazon_prices[i]
+        print(f"The difference in price is {diff}")
+    else:
+        print(f"Price of {products[i]} at Flipkart is lower and the price is {flipkart_prices[i]}")
+        diff=amazon_prices[i] - flipkart_prices[i]
+        print(f"The difference in price is {diff}")
+
+Answer to question 4
+
+login_hours = [1, 3, 5, 7, 2, 6, 8, 4, 9, 10]
+login_hours_even=[]
+login_hours_odd=[]
+login_hours_peak=[]
+sum=0
+for i in login_hours:
+    if i%2 == 0:
+        login_hours_even.append(i)
+    else:
+        login_hours_odd.append(i)
+print(login_hours_even)
+print(login_hours_odd)
+for i in login_hours:
+     if i > 5:
+      sum=sum+1 
+      login_hours_peak.append(i)
+print(login_hours_peak)
+login_hours.sort()
+print(login_hours)
+print(f" The number of logins in peak hour is {sum}")
+
+
+
